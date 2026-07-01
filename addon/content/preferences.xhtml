@@ -21,6 +21,32 @@
       preference="input"
     ></html:input>
   </hbox>
+  <label><html:h2 data-l10n-id="pref-timecode-title"></html:h2></label>
+  <hbox align="center">
+    <html:label
+      for="zotero-prefpane-__addonRef__-timecodeFormat"
+      data-l10n-id="pref-timecode-format"
+    ></html:label>
+    <html:input
+      type="text"
+      size="30"
+      id="zotero-prefpane-__addonRef__-timecodeFormat"
+      preference="timecodeFormat"
+    ></html:input>
+  </hbox>
+  <hbox align="center">
+    <html:label
+      for="zotero-prefpane-__addonRef__-timecodeSeparator"
+      data-l10n-id="pref-timecode-separator"
+    ></html:label>
+    <html:input
+      type="text"
+      size="6"
+      id="zotero-prefpane-__addonRef__-timecodeSeparator"
+      preference="timecodeSeparator"
+    ></html:input>
+  </hbox>
+  <html:label data-l10n-id="pref-timecode-hint"></html:label>
   <hbox class="virtualized-table-container" flex="1" height="300px">
     <html:div id="__addonRef__-table-container" />
   </hbox>

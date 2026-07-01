@@ -3,3 +3,7 @@ pref-enable =
     .label = 开启
 pref-input = 输入
 pref-help = { $name } Build { $version } { $time }
+pref-timecode-title = 时间编码
+pref-timecode-format = 格式串
+pref-timecode-separator = 分隔符
+pref-timecode-hint = 占位符：YYYY YY MM M DD D HH H mm m ss s。按每条的“添加时间”作用于选中的文献/笔记。右键 > 🕒 添加时间编码。

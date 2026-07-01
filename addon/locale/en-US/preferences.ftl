@@ -3,3 +3,7 @@ pref-enable =
     .label = Enable
 pref-input = Input
 pref-help = { $name } Build { $version } { $time }
+pref-timecode-title = Time Code
+pref-timecode-format = Format
+pref-timecode-separator = Separator
+pref-timecode-hint = Tokens: YYYY YY MM M DD D HH H mm m ss s. Applies to selected items/notes using each item's "date added". Right-click > 🕒 Add Time Code.

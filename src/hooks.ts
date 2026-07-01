@@ -9,6 +9,7 @@ import { getString, initLocale } from "./utils/locale";
 import { registerPrefsScripts } from "./modules/preferenceScript";
 import { createZToolkit } from "./utils/ztoolkit";
 import { registerMyFirstMenuItem } from "./modules/myFirstFeature";
+import { registerTimeCodeMenu } from "./modules/timecode/timeCodeMenu";
 
 async function onStartup() {
   await Promise.all([
@@ -79,6 +80,9 @@ async function onMainWindowLoad(win: _ZoteroTypes.MainWindow): Promise<void> {
 
   // 👇 我的第一个功能：往「工具」菜单加一个菜单项
   registerMyFirstMenuItem();
+
+  // 👇 时间编码：条目右键「添加/移除时间编码」，按添加时间给标题加前缀
+  registerTimeCodeMenu();
 
   PromptExampleFactory.registerNormalCommandExample();
 

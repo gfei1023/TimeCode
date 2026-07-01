@@ -1,22 +1,22 @@
 {
-  "name": "my-first-zotero-plugin",
+  "name": "zotero-timecode",
   "type": "module",
   "version": "0.1.0",
-  "description": "My first Zotero 8 plugin (learning project)",
+  "description": "给 Zotero 文献/笔记按添加时间生成编码前缀",
   "config": {
-    "addonName": "My First Zotero Plugin",
-    "addonID": "my-first-plugin@example.com",
-    "addonRef": "myfirstplugin",
-    "addonInstance": "MyFirstPlugin",
-    "prefsPrefix": "extensions.zotero.myfirstplugin"
+    "addonName": "时间编码 (Time Code)",
+    "addonID": "timecode@gaofei.dev",
+    "addonRef": "timecode",
+    "addonInstance": "TimeCode",
+    "prefsPrefix": "extensions.zotero.timecode"
   },
   "author": "gaofei",
   "license": "AGPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gaofei/my-first-zotero-plugin.git"
+    "url": "git+https://github.com/gfei1023/zotero-timecode.git"
   },
-  "homepage": "https://github.com/gaofei/my-first-zotero-plugin#readme",
+  "homepage": "https://github.com/gfei1023/zotero-timecode#readme",
   "scripts": {
     "start": "zotero-plugin serve",
     "build": "zotero-plugin build && tsc --noEmit",

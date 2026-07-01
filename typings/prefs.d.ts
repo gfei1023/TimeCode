@@ -9,6 +9,8 @@ declare namespace _ZoteroTypes {
     PluginPrefsMap: {
       "enable": boolean;
       "input": string;
+      "timecodeFormat": string;
+      "timecodeSeparator": string;
     };
   }
 }
